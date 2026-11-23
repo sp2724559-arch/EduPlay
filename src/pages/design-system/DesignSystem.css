@@ -1,0 +1,285 @@
+
+.design-page {
+  width: 100%;
+  max-width: 1440px;
+  margin: auto;
+  padding: 40px;
+}
+
+.design-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 24px;
+  margin-bottom: 48px;
+}
+
+.design-label {
+  color: var(--primary);
+  font-size: 13px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+}
+
+.design-header h1 {
+  font-size: 36px;
+  margin: 8px 0;
+}
+
+.design-header p,
+.section-description {
+  color: var(--text-secondary);
+}
+
+.design-logo {
+  background: var(--primary-light);
+  color: var(--primary-dark);
+  padding: 14px 20px;
+  border-radius: 16px;
+  font-weight: 900;
+  font-size: 20px;
+}
+
+.design-section {
+  background: var(--bg-white);
+  border: 1px solid var(--border-color);
+  border-radius: 24px;
+  padding: 28px;
+  margin-bottom: 28px;
+  box-shadow: var(--shadow-card);
+}
+
+.design-section h2 {
+  font-size: 23px;
+  margin-bottom: 4px;
+}
+
+.section-description {
+  margin-bottom: 24px;
+}
+
+.color-grid {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.color-item {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-size: 14px;
+}
+
+.color-item span {
+  color: var(--text-secondary);
+}
+
+.color-box {
+  height: 90px;
+  border-radius: 14px;
+}
+
+.purple { background: #6C63FF; }
+.yellow { background: #FFB84D; }
+.green { background: #47CFA0; }
+.pink { background: #FF7C91; }
+.blue { background: #65B9FF; }
+
+.typography-preview {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.typography-preview h1 {
+  font-size: 32px;
+}
+
+.typography-preview h2 {
+  font-size: 24px;
+}
+
+.typography-preview h3 {
+  font-size: 18px;
+}
+
+.typography-preview p,
+.typography-preview small {
+  color: var(--text-secondary);
+}
+
+.button-preview {
+  display: flex;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+
+.btn-success {
+  min-height: 48px;
+  padding: 12px 20px;
+  border: none;
+  border-radius: var(--button-radius);
+  background: var(--success);
+  color: var(--text-main);
+  font-weight: 800;
+  transition: var(--transition-fast);
+}
+
+.btn-success:hover {
+  transform: translateY(-2px);
+  filter: brightness(0.96);
+}
+
+.preview-game-card {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+.game-art {
+  width: 100%;
+  height: 140px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 16px;
+  font-size: 64px;
+}
+
+.math-art { background: #EEECFF; }
+.memory-art { background: #E1F8EF; }
+.word-art { background: #FFE8ED; }
+
+.preview-game-card h3 {
+  font-size: 19px;
+}
+
+.preview-game-card p {
+  color: var(--text-secondary);
+  font-size: 14px;
+}
+
+.card-button {
+  width: 100%;
+}
+
+.badge-green {
+  background: #E1F8EF;
+  color: #16865F;
+}
+
+.badge-pink {
+  background: #FFE8ED;
+  color: #C94B70;
+}
+
+.progress-demo {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  max-width: 600px;
+}
+
+.progress-heading {
+  display: flex;
+  justify-content: space-between;
+}
+
+.progress-green {
+  background: var(--success);
+}
+
+.reward-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.reward-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 8px;
+  padding: 24px 12px;
+  border-radius: 18px;
+  background: var(--bg-soft);
+}
+
+.reward-card span {
+  font-size: 40px;
+}
+
+.reward-card small {
+  color: var(--text-secondary);
+}
+
+.design-footer {
+  text-align: center;
+  padding: 28px;
+  color: var(--text-secondary);
+}
+
+.design-footer strong {
+  color: var(--primary);
+  font-size: 22px;
+}
+
+/* Tablet */
+@media (max-width: 1023px) {
+  .design-page {
+    padding: 24px;
+  }
+
+  .game-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .color-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+/* Mobile */
+@media (max-width: 767px) {
+  .design-page {
+    padding: 16px;
+  }
+
+  .design-header {
+    flex-direction: column;
+    align-items: flex-start;
+    margin-bottom: 28px;
+  }
+
+  .design-header h1 {
+    font-size: 28px;
+  }
+
+  .design-section {
+    padding: 18px;
+    margin-bottom: 18px;
+  }
+
+  .color-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .game-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .reward-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .button-preview {
+    flex-direction: column;
+  }
+
+  .button-preview button {
+    width: 100%;
+  }
+}

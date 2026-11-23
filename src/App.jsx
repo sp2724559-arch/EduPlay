@@ -1,12 +1,7 @@
-import './App.css'
+import DesignSystem from "./pages/design-system/DesignSystem";
 
 function App() {
-  return (
-    <div className="eduplay-app">
-      <h1>EduPlay</h1>
-      <p>Learn, Play, and Grow!</p>
-    </div>
-  )
+  return <DesignSystem />;
 }
 
-export default App
+export default App;
