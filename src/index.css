@@ -1,0 +1,111 @@
+
+/* =================================
+   EDUPLAY - GLOBAL DESIGN SYSTEM
+   ================================= */
+
+:root {
+  /* Brand colors */
+  --primary: #6C63FF;
+  --primary-dark: #5549E8;
+  --primary-light: #EEECFF;
+
+  /* Accent colors */
+  --accent-yellow: #FFB84D;
+  --accent-green: #47CFA0;
+  --accent-pink: #FF7C91;
+  --accent-blue: #65B9FF;
+
+  /* Backgrounds */
+  --bg-main: #F6F7FC;
+  --bg-white: #FFFFFF;
+  --bg-soft: #F0F1FF;
+
+  /* Text */
+  --text-main: #282943;
+  --text-secondary: #777B95;
+  --text-white: #FFFFFF;
+
+  /* Borders */
+  --border-color: #E7E9F2;
+
+  /* Shadows */
+  --shadow-soft: 0 8px 24px rgba(40, 41, 67, 0.06);
+  --shadow-card: 0 4px 16px rgba(40, 41, 67, 0.05);
+
+  /* Rounded corners */
+  --radius-sm: 10px;
+  --radius-md: 16px;
+  --radius-lg: 24px;
+  --radius-xl: 32px;
+
+  /* Spacing */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 24px;
+  --space-6: 32px;
+  --space-7: 48px;
+
+  /* Typography */
+  --font-main: "Nunito", "Segoe UI", Arial, sans-serif;
+}
+
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* HTML */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Body */
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  font-family: var(--font-main);
+  background: var(--bg-main);
+  color: var(--text-main);
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* React root */
+#root {
+  width: 100%;
+  min-height: 100vh;
+}
+
+/* Common elements */
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+  border: none;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+/* Remove default link styles */
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+/* Selection */
+::selection {
+  background: var(--primary-light);
+  color: var(--primary-dark);
+}
