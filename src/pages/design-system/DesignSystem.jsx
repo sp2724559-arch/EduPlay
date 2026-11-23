@@ -1,4 +1,5 @@
-
+import "./DesignSystem.css";
+import BuddyAssistant from "../../components/buddy/BuddyAssistant";
 function DesignSystem() {
   return (
     <main className="design-page">
@@ -202,6 +203,7 @@ function DesignSystem() {
         <strong>EduPlay</strong>
         <p>Learn, Play, and Grow! 🎓</p>
       </footer>
+      <BuddyAssistant />
     </main>
   );
 }

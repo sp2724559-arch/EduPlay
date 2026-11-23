@@ -1,0 +1,293 @@
+
+/* ==============================
+   BUDDY AI ASSISTANT
+   ============================== */
+
+.buddy-container {
+  position: fixed;
+  right: 24px;
+  bottom: 24px;
+  z-index: 9999;
+  font-family: inherit;
+}
+
+/* Floating Button */
+
+.buddy-floating-button {
+  position: relative;
+  width: 68px;
+  height: 68px;
+  border: none;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #6C63FF, #9189FF);
+  box-shadow: 0 8px 25px rgba(108, 99, 255, 0.35);
+  cursor: pointer;
+  transition: transform 0.25s ease;
+}
+
+.buddy-floating-button:hover {
+  transform: scale(1.08);
+}
+
+.buddy-avatar {
+  font-size: 36px;
+}
+
+.buddy-notification {
+  position: absolute;
+  top: 5px;
+  right: 5px;
+  width: 13px;
+  height: 13px;
+  background: #47CFA0;
+  border: 2px solid white;
+  border-radius: 50%;
+}
+
+/* Chat Window */
+
+.buddy-chat-window {
+  width: 360px;
+  height: 530px;
+  max-height: calc(100dvh - 100px);
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  background: #FFFFFF;
+  border: 1px solid #E7E9F2;
+  border-radius: 22px;
+  box-shadow: 0 12px 45px rgba(40, 41, 67, 0.18);
+  animation: buddyAppear 0.25s ease;
+}
+
+@keyframes buddyAppear {
+  from {
+    opacity: 0;
+    transform: translateY(15px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Header */
+
+.buddy-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 17px;
+  background: linear-gradient(135deg, #6C63FF, #887EFF);
+  color: white;
+}
+
+.buddy-header-info {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.buddy-header-avatar {
+  width: 45px;
+  height: 45px;
+  display: grid;
+  place-items: center;
+  background: white;
+  border-radius: 14px;
+  font-size: 27px;
+}
+
+.buddy-header h3 {
+  margin: 0 0 4px;
+  font-size: 17px;
+}
+
+.buddy-status {
+  font-size: 12px;
+  opacity: 0.9;
+}
+
+.buddy-close-button {
+  width: 34px;
+  height: 34px;
+  border: none;
+  border-radius: 10px;
+  background: rgba(255, 255, 255, 0.2);
+  color: white;
+  font-size: 19px;
+  cursor: pointer;
+}
+
+/* Chat Body */
+
+.buddy-chat-body {
+  flex: 1;
+  min-height: 0;
+  padding: 18px;
+  overflow-y: auto;
+  background: #F8F8FF;
+}
+
+.buddy-welcome {
+  text-align: center;
+  margin-bottom: 22px;
+}
+
+.buddy-large-avatar {
+  width: 76px;
+  height: 76px;
+  display: grid;
+  place-items: center;
+  margin: 0 auto 12px;
+  border-radius: 24px;
+  background: #EEECFF;
+  font-size: 46px;
+}
+
+.buddy-welcome h3 {
+  margin: 0 0 8px;
+  color: #282943;
+  font-size: 18px;
+}
+
+.buddy-welcome p {
+  margin: 0;
+  color: #777B95;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+/* Suggestions */
+
+.buddy-suggestions {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+}
+
+.buddy-suggestions strong {
+  margin-bottom: 4px;
+  color: #282943;
+  font-size: 13px;
+}
+
+.buddy-suggestion-button {
+  padding: 11px;
+  text-align: left;
+  border: 1px solid #E5E2FF;
+  border-radius: 12px;
+  background: white;
+  color: #5549E8;
+  font-size: 12px;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.buddy-suggestion-button:hover {
+  background: #EEECFF;
+}
+
+/* Messages */
+
+.buddy-messages {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-top: 16px;
+}
+
+.buddy-message {
+  max-width: 88%;
+  padding: 11px 13px;
+  border-radius: 14px;
+  font-size: 13px;
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+}
+
+.buddy-message.user {
+  align-self: flex-end;
+  background: #6C63FF;
+  color: white;
+  border-bottom-right-radius: 4px;
+}
+
+.buddy-message.buddy {
+  align-self: flex-start;
+  background: white;
+  color: #282943;
+  border: 1px solid #E7E9F2;
+  border-bottom-left-radius: 4px;
+}
+
+/* Input */
+
+.buddy-input-area {
+  display: flex;
+  gap: 8px;
+  padding: 12px;
+  background: white;
+  border-top: 1px solid #E7E9F2;
+}
+
+.buddy-input-area input {
+  flex: 1;
+  min-width: 0;
+  height: 44px;
+  padding: 0 12px;
+  border: 1px solid #E7E9F2;
+  border-radius: 12px;
+  outline: none;
+  font-size: 13px;
+}
+
+.buddy-input-area input:focus {
+  border-color: #6C63FF;
+}
+
+.buddy-input-area button {
+  width: 44px;
+  height: 44px;
+  border: none;
+  border-radius: 12px;
+  background: #6C63FF;
+  color: white;
+  font-size: 22px;
+  cursor: pointer;
+}
+
+.buddy-input-area button:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+/* Footer */
+
+.buddy-footer {
+  padding: 8px;
+  text-align: center;
+  background: white;
+  color: #9999AD;
+  font-size: 10px;
+}
+
+/* Mobile */
+
+@media (max-width: 480px) {
+  .buddy-container {
+    right: 14px;
+    bottom: 14px;
+  }
+
+  .buddy-chat-window {
+    width: min(360px, calc(100vw - 28px));
+    height: min(530px, calc(100dvh - 90px));
+  }
+
+  .buddy-floating-button {
+    width: 60px;
+    height: 60px;
+  }
+}
