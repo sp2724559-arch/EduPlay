@@ -228,3 +228,92 @@ a {
   background: var(--primary);
   transition: width 0.4s ease;
 }
+
+
+/* =================================
+   EDUPLAY - RESPONSIVE DESIGN
+   ================================= */
+
+/* Main page container */
+.page-container {
+  width: 100%;
+  max-width: var(--content-max-width);
+  margin: 0 auto;
+  padding: 32px;
+}
+
+/* Responsive game grid */
+.game-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+}
+
+/* Responsive category grid */
+.category-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 16px;
+}
+
+/* Responsive section spacing */
+.page-section {
+  margin-bottom: 40px;
+}
+
+/* Tablet */
+@media (max-width: 1023px) {
+  .page-container {
+    padding: 24px;
+  }
+
+  .game-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px;
+  }
+
+  .category-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+/* Mobile */
+@media (max-width: 767px) {
+  .page-container {
+    padding: 16px;
+  }
+
+  .game-grid {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  .category-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+  }
+
+  .page-section {
+    margin-bottom: 28px;
+  }
+
+  .ui-card {
+    padding: 16px;
+  }
+
+  .btn-primary,
+  .btn-secondary {
+    min-height: 48px;
+  }
+}
+
+/* Small mobile */
+@media (max-width: 380px) {
+  .page-container {
+    padding: 12px;
+  }
+
+  .category-grid {
+    grid-template-columns: 1fr;
+  }
+}
