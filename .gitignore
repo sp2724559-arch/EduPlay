@@ -22,3 +22,23 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+server/.env
+.env
+.env.*
+!.env.example
+# Dependencies
+node_modules/
+**/node_modules/
+
+# Environment variables and secrets
+.env
+.env.*
+**/.env
+**/.env.*
+
+# Build output
+dist/
+.firebase/
+
+# Debug logs
+npm-debug.log*

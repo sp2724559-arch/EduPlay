@@ -1,0 +1,428 @@
+
+.dashboard {
+  min-height: 100vh;
+  display: flex;
+  background: #F6F7FC;
+  color: #292744;
+  font-family: "Nunito", sans-serif;
+}
+
+.dashboard-sidebar {
+  width: 250px;
+  min-width: 250px;
+  background: white;
+  padding: 28px 18px;
+  display: flex;
+  flex-direction: column;
+  border-right: 1px solid #eeeef5;
+}
+
+.dashboard-logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 0 12px 35px;
+  color: #6C63FF;
+}
+
+.dashboard-logo span { font-size: 30px; }
+.dashboard-logo h2 { margin: 0; font-size: 25px; }
+
+.dashboard-nav {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.nav-item {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  padding: 14px;
+  border-radius: 12px;
+  text-decoration: none;
+  color: #77758B;
+  font-weight: 700;
+}
+
+.nav-item.active, .nav-item:hover {
+  background: #EEECFF;
+  color: #6C63FF;
+}
+
+.sidebar-bottom {
+  margin-top: auto;
+  padding: 20px 14px;
+  background: #F5F2FF;
+  border-radius: 16px;
+  line-height: 1.6;
+}
+
+.sidebar-bottom span { font-size: 25px; }
+.sidebar-bottom strong { display: block; }
+.sidebar-bottom p { margin: 4px 0 0; font-size: 13px; color: #77758B; }
+
+.dashboard-main {
+  width: calc(100% - 250px);
+  max-width: 1500px;
+  margin: auto;
+  padding: 30px 36px;
+}
+
+.dashboard-header, .profile-info, .section-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+}
+
+.dashboard-header h1 { margin: 0; font-size: 28px; }
+.dashboard-header p, .section-heading p { color: #858397; margin: 6px 0 0; }
+
+.profile-info { gap: 12px; }
+.profile-info small { display: block; color: #858397; margin-top: 3px; }
+.notification { font-size: 22px; margin-right: 10px; }
+.avatar {
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+  background: #FFE6D8;
+  display: grid;
+  place-items: center;
+  font-size: 25px;
+}
+
+.welcome-banner {
+  margin-top: 30px;
+  padding: 35px;
+  border-radius: 22px;
+  background: linear-gradient(120deg, #7066F5, #A18AFB);
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  overflow: hidden;
+}
+
+.welcome-label { font-size: 11px; letter-spacing: 2px; font-weight: 800; }
+.welcome-banner h2 { font-size: 28px; margin: 12px 0; }
+.welcome-banner p { color: #EEECFF; }
+.welcome-illustration { font-size: 105px; padding: 0 30px; }
+
+.start-learning-btn {
+  display: inline-block;
+  background: white;
+  color: #665BEA;
+  text-decoration: none;
+  font-weight: 800;
+  padding: 12px 20px;
+  border-radius: 12px;
+  margin-top: 12px;
+}
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 18px;
+  margin-top: 24px;
+}
+
+.stat-card {
+  background: white;
+  border-radius: 17px;
+  padding: 20px;
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  box-shadow: 0 4px 15px #29274408;
+}
+
+.stat-card > span { font-size: 30px; }
+.stat-card strong { display: block; font-size: 21px; }
+.stat-card small { color: #858397; }
+
+.dashboard-section { margin-top: 38px; }
+.section-heading h2 { margin: 0; font-size: 21px; }
+.section-heading a { color: #6C63FF; text-decoration: none; font-weight: 800; }
+
+.challenge-tag {
+  background: #FFF0D8;
+  color: #D98B20;
+  padding: 9px 15px;
+  border-radius: 20px;
+  font-weight: 800;
+  white-space: nowrap;
+}
+
+.challenge-card {
+  background: white;
+  border-radius: 18px;
+  margin-top: 18px;
+  padding: 22px;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.challenge-icon {
+  width: 65px;
+  height: 65px;
+  flex-shrink: 0;
+  border-radius: 17px;
+  background: #FFF0D8;
+  display: grid;
+  place-items: center;
+  font-size: 34px;
+}
+
+.challenge-details { flex: 1; }
+.challenge-details h3 { margin: 0 0 5px; }
+.challenge-details p { color: #858397; margin: 0 0 12px; }
+.challenge-progress > div:first-child {
+  display: flex;
+  justify-content: space-between;
+  font-size: 12px;
+  margin-bottom: 6px;
+}
+
+.progress-track {
+  height: 9px;
+  border-radius: 20px;
+  background: #EEEFF5;
+  overflow: hidden;
+}
+
+.progress-fill {
+  width: 40%;
+  height: 100%;
+  background: #47CFA0;
+  border-radius: inherit;
+}
+
+.challenge-button, .game-info button {
+  border: 0;
+  background: #6C63FF;
+  color: white;
+  border-radius: 11px;
+  padding: 12px 18px;
+  font-weight: 800;
+  cursor: pointer;
+}
+
+.category-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 18px;
+  margin-top: 18px;
+}
+
+.dashboard-category {
+  background: white;
+  padding: 20px;
+  border-radius: 17px;
+  transition: transform 0.2s;
+}
+
+.dashboard-category:hover, .dashboard-game:hover { transform: translateY(-4px); }
+
+.category-icon {
+  width: 55px;
+  height: 55px;
+  border-radius: 15px;
+  display: grid;
+  place-items: center;
+  font-size: 28px;
+}
+
+.dashboard-category h3 { margin: 13px 0 3px; }
+.dashboard-category p { color: #858397; margin: 0; font-size: 13px; }
+
+.games-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+  margin-top: 18px;
+}
+
+.dashboard-game {
+  background: white;
+  border-radius: 18px;
+  overflow: hidden;
+  transition: transform 0.2s;
+}
+
+.game-art {
+  height: 145px;
+  display: grid;
+  place-items: center;
+  position: relative;
+}
+
+.game-art > span { font-size: 65px; }
+.game-art small {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  background: white;
+  padding: 5px 10px;
+  border-radius: 20px;
+}
+
+.game-info { padding: 17px; }
+.game-info > span { color: #8C83E9; font-size: 12px; font-weight: 800; }
+.game-info h3 { margin: 6px 0 13px; }
+.game-info button { width: 100%; }
+
+.learning-progress-card {
+  margin-top: 18px;
+  background: white;
+  border-radius: 18px;
+  padding: 24px;
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 15px;
+  align-items: center;
+}
+
+.learning-progress-card h3 { margin: 0 0 5px; }
+.learning-progress-card p { color: #858397; margin: 0; }
+.learning-progress-card > strong { font-size: 25px; color: #6C63FF; }
+.learning-progress-card .progress-track { grid-column: 1 / -1; }
+.weekly-progress-fill {
+  width: 80%;
+  height: 100%;
+  background: #47CFA0;
+  border-radius: inherit;
+}
+
+.dashboard-footer {
+  text-align: center;
+  padding: 35px 0 15px;
+  color: #9997A9;
+  font-size: 13px;
+}
+
+@media (max-width: 1100px) {
+  .stats-grid { grid-template-columns: repeat(2, 1fr); }
+  .category-grid { grid-template-columns: repeat(2, 1fr); }
+}
+
+@media (max-width: 767px) {
+  .dashboard-sidebar { display: none; }
+  .dashboard-main { width: 100%; padding: 20px 15px; }
+  .dashboard-header { align-items: flex-start; }
+  .dashboard-header h1 { font-size: 21px; }
+  .dashboard-header p { font-size: 13px; }
+  .profile-info { gap: 6px; }
+  .profile-info > div:last-child, .notification { display: none; }
+  .welcome-banner { padding: 24px 18px; }
+  .welcome-banner h2 { font-size: 22px; }
+  .welcome-banner p { font-size: 13px; }
+  .welcome-illustration { font-size: 60px; padding: 0; }
+  .stats-grid { gap: 10px; }
+  .stat-card { padding: 13px 10px; gap: 8px; }
+  .stat-card > span { font-size: 23px; }
+  .stat-card strong { font-size: 16px; }
+  .stat-card small { font-size: 11px; }
+  .challenge-card { flex-wrap: wrap; }
+  .challenge-details { min-width: 180px; }
+  .challenge-button { width: 100%; }
+  .games-grid { grid-template-columns: 1fr; }
+  .section-heading h2 { font-size: 18px; }
+  .section-heading p { font-size: 12px; }
+}
+
+@media (max-width: 380px) {
+  .category-grid { grid-template-columns: 1fr; }
+}
+
+/* Dashboard interactive buttons */
+.dashboard-nav button,
+.section-heading button,
+.dashboard-category,
+.stat-card,
+.dashboard-profile-button,
+.weekly-progress-button {
+  font-family: inherit;
+  cursor: pointer;
+  border: none;
+}
+
+/* Sidebar buttons */
+.dashboard-nav button {
+  width: 100%;
+  text-align: left;
+  background: transparent;
+}
+
+/* Profile button */
+.dashboard-profile-button {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  background: transparent;
+  color: inherit;
+  padding: 8px;
+  border-radius: 14px;
+  transition: 0.2s ease;
+}
+
+.dashboard-profile-button:hover {
+  background: rgba(139, 124, 255, 0.1);
+}
+
+/* Category buttons */
+.dashboard-category {
+  width: 100%;
+  text-align: left;
+  color: inherit;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.dashboard-category:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 22px rgba(0, 0, 0, 0.08);
+}
+
+/* Stats cards */
+.stat-card {
+  color: inherit;
+  text-align: left;
+  transition: transform 0.2s ease;
+}
+
+.stat-card:hover {
+  transform: translateY(-4px);
+}
+
+/* Section action buttons */
+.section-heading button {
+  background: transparent;
+  color: #7563e8;
+  font-weight: 700;
+}
+
+/* Profile information */
+.dashboard-profile-button small {
+  display: block;
+}
+
+/* Weekly progress action */
+.weekly-progress-button {
+  background: #eeeaff;
+  color: #6955db;
+  border-radius: 10px;
+  padding: 10px 16px;
+  font-weight: 700;
+}
+
+/* Keyboard accessibility */
+.dashboard button:focus-visible {
+  outline: 3px solid #8b7cff;
+  outline-offset: 3px;
+}
+
+/* Start Learning */
+.start-learning-btn {
+  cursor: pointer;
+}

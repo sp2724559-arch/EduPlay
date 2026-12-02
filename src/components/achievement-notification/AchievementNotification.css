@@ -1,0 +1,68 @@
+
+.achievement-toast {
+  position: fixed;
+  top: 90px;
+  right: 25px;
+  z-index: 9999;
+  width: min(350px, calc(100vw - 32px));
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  padding: 18px;
+  background: white;
+  border: 1px solid #e6ddff;
+  border-radius: 16px;
+  box-shadow: 0 12px 35px rgba(40, 30, 80, 0.18);
+  animation: achievementSlideIn 0.4s ease;
+}
+
+.achievement-toast-icon {
+  width: 55px;
+  height: 55px;
+  flex-shrink: 0;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: #f0eaff;
+  font-size: 30px;
+}
+
+.achievement-toast-content {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.achievement-toast-content strong {
+  color: #8057e8;
+  font-size: 13px;
+}
+
+.achievement-toast-content span {
+  color: #26334d;
+  font-weight: 800;
+}
+
+.achievement-toast-content small {
+  color: #718096;
+  font-size: 12px;
+}
+
+@keyframes achievementSlideIn {
+  from {
+    opacity: 0;
+    transform: translateX(35px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@media (max-width: 500px) {
+  .achievement-toast {
+    top: 75px;
+    right: 16px;
+  }
+}

@@ -1,22 +1,104 @@
-#root {
+
+.app-navigation {
+  position: sticky;
+  top: 0;
+  z-index: 100;
   width: 100%;
-  min-height: 100vh;
+  min-height: 72px;
+  padding: 12px 5%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  background: #ffffff;
+  border-bottom: 1px solid #ececf4;
+  box-shadow: 0 3px 15px rgba(40, 35, 90, 0.05);
 }
 
-.eduplay-app {
-  min-height: 100vh;
+.app-nav-logo {
+  color: #6c63ff;
+  font-size: 25px;
+  font-weight: 900;
+  white-space: nowrap;
+}
+
+.app-nav-links {
   display: flex;
-  flex-direction: column;
   align-items: center;
   justify-content: center;
-  text-align: center;
+  gap: 10px;
+  flex-wrap: wrap;
 }
 
-.eduplay-app h1 {
-  font-size: 3rem;
-  margin-bottom: 10px;
+.app-nav-link {
+  padding: 10px 14px;
+  border-radius: 12px;
+  color: #666579;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 800;
+  transition: 0.2s ease;
 }
 
-.eduplay-app p {
-  font-size: 1.2rem;
+.app-nav-link:hover {
+  background: #f1efff;
+  color: #6c63ff;
+}
+
+.app-nav-link.active {
+  background: #eeecff;
+  color: #5549e8;
+}
+
+.app-login-link {
+  padding: 11px 20px;
+  border-radius: 12px;
+  background: #6c63ff;
+  color: #ffffff;
+  text-decoration: none;
+  font-weight: 800;
+  white-space: nowrap;
+}
+
+.app-login-link:hover {
+  background: #5549e8;
+}
+
+.app-page {
+  min-height: calc(100vh - 72px);
+}
+
+@media (max-width: 700px) {
+  .app-navigation {
+    position: relative;
+    flex-direction: column;
+    padding: 16px 12px;
+    gap: 12px;
+  }
+
+  .app-nav-links {
+    width: 100%;
+    gap: 5px;
+  }
+
+  .app-nav-link {
+    padding: 9px 10px;
+    font-size: 12px;
+  }
+
+  .app-login-link {
+    padding: 9px 18px;
+  }
+}
+
+/* Use the shared navigation instead of duplicate page headers. */
+.dashboard-sidebar,
+.library-header,
+.rewards-header,
+.profile-setup-header {
+  display: none !important;
+}
+
+.dashboard-main {
+  width: 100% !important;
 }

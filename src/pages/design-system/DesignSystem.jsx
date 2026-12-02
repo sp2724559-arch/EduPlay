@@ -8,7 +8,7 @@ function DesignSystem() {
           <span className="design-label">EDUPLAY COMPONENT LIBRARY</span>
           <h1>Design System</h1>
           <p>
-            A colorful and friendly design system for learning,
+      <h1></h1>      A colorful and friendly design system for learning,
             playing and growing.
           </p>
         </div>

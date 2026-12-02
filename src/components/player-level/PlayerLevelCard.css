@@ -1,0 +1,88 @@
+.player-level-card {
+  width: 100%;
+  padding: 24px;
+  border-radius: 20px;
+  background: linear-gradient(135deg, #ffffff, #f0f4ff);
+  border: 1px solid #dce5ff;
+  box-shadow: 0 5px 18px rgba(40, 60, 120, 0.08);
+  box-sizing: border-box;
+}
+
+.player-level-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.player-level-label {
+  color: #68758f;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  margin: 0 0 6px;
+}
+
+.player-level-header h2 {
+  color: #273b80;
+  font-size: 28px;
+  margin: 0;
+}
+
+.player-level-title {
+  display: inline-block;
+  margin-top: 6px;
+  padding: 5px 12px;
+  border-radius: 20px;
+  background: #e1eaff;
+  color: #3155a5;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.player-level-icon {
+  font-size: 42px;
+}
+
+.player-xp-total {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 24px 0 18px;
+  color: #485574;
+}
+
+.player-xp-total strong {
+  color: #263e91;
+  font-size: 20px;
+}
+
+.player-xp-progress-info {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 9px;
+  color: #596783;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.player-xp-progress-track {
+  height: 12px;
+  width: 100%;
+  background: #dce4f5;
+  border-radius: 20px;
+  overflow: hidden;
+}
+
+.player-xp-progress-fill {
+  height: 100%;
+  background: linear-gradient(90deg, #647ef5, #8b5cf6);
+  border-radius: 20px;
+  transition: width 0.4s ease;
+}
+
+.player-xp-message {
+  margin: 15px 0 0;
+  color: #64708a;
+  font-size: 13px;
+}

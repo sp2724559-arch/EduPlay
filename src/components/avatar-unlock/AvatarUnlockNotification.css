@@ -1,0 +1,104 @@
+.avatar-unlock-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 10000;
+  background: rgba(10, 10, 30, 0.75);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  animation: avatarOverlayFade 0.3s ease;
+}
+
+.avatar-unlock-card {
+  position: relative;
+  width: 100%;
+  max-width: 380px;
+  padding: 35px 25px;
+  border-radius: 25px;
+  text-align: center;
+  background: linear-gradient(145deg, #ffffff, #f3efff);
+  box-shadow: 0 20px 70px rgba(139, 124, 255, 0.35);
+  animation: avatarCardPop 0.45s cubic-bezier(0.2, 1.4, 0.4, 1);
+}
+
+.avatar-unlock-close {
+  position: absolute;
+  top: 12px;
+  right: 15px;
+  border: none;
+  background: transparent;
+  font-size: 28px;
+  cursor: pointer;
+  color: #777;
+}
+
+.avatar-unlock-confetti {
+  font-size: 28px;
+  margin-bottom: 12px;
+}
+
+.avatar-unlock-card h2 {
+  color: #6c55d9;
+  margin-bottom: 10px;
+}
+
+.avatar-unlock-icon {
+  font-size: 85px;
+  margin: 15px 0;
+  animation: avatarBounce 1.2s infinite;
+}
+
+.avatar-unlock-card h3 {
+  font-size: 24px;
+  color: #333;
+}
+
+.avatar-unlock-card p {
+  color: #666;
+  margin: 15px 0 25px;
+}
+
+.avatar-unlock-button {
+  border: none;
+  padding: 12px 28px;
+  border-radius: 30px;
+  background: linear-gradient(135deg, #8b7cff, #65b9ff);
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  transition: transform 0.2s;
+}
+
+.avatar-unlock-button:hover {
+  transform: scale(1.05);
+}
+
+@keyframes avatarOverlayFade {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes avatarCardPop {
+  from {
+    transform: scale(0.6);
+    opacity: 0;
+  }
+  to {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+@keyframes avatarBounce {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}

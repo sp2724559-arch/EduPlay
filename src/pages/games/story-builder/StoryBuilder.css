@@ -1,0 +1,282 @@
+
+.story-builder {
+  min-height: 100vh;
+  padding: 30px 20px;
+  background: linear-gradient(135deg, #fff1d6, #d9f8e6, #dceaff);
+  font-family: Arial, sans-serif;
+  color: #29354b;
+}
+
+.story-container {
+  max-width: 850px;
+  margin: 0 auto;
+}
+
+.story-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  flex-wrap: wrap;
+  margin-bottom: 25px;
+}
+
+.story-back-button {
+  background: white;
+  border: 1px solid #d8dfeb;
+  color: #34445f;
+  padding: 10px 18px;
+  border-radius: 12px;
+  cursor: pointer;
+}
+
+.story-header-title {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.story-header-title span {
+  font-size: 2rem;
+}
+
+.story-header-title h1 {
+  font-size: 1.8rem;
+  margin: 0;
+}
+
+.story-stars {
+  background: #fff0a8;
+  color: #795500;
+  padding: 12px 20px;
+  border-radius: 30px;
+  font-weight: bold;
+}
+
+/* PROGRESS */
+
+.story-progress {
+  margin-bottom: 25px;
+}
+
+.story-progress-info {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 10px;
+  font-size: 0.95rem;
+  color: #52637b;
+}
+
+.story-progress-track {
+  height: 12px;
+  background: #d3dce9;
+  border-radius: 30px;
+  overflow: hidden;
+}
+
+.story-progress-fill {
+  height: 100%;
+  background: linear-gradient(90deg, #ffbd5c, #64d7a1);
+  border-radius: 30px;
+  transition: width 0.4s ease;
+}
+
+/* STORY CARD */
+
+.story-card {
+  background: white;
+  padding: 35px;
+  border-radius: 25px;
+  box-shadow: 0 12px 35px rgba(50, 70, 100, 0.1);
+  text-align: center;
+}
+
+.story-illustration {
+  width: 140px;
+  height: 140px;
+  margin: 0 auto 20px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #e5f8ce, #c7f0dd);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 5rem;
+}
+
+.story-scene-label {
+  display: inline-block;
+  background: #fff3d5;
+  color: #936319;
+  padding: 8px 15px;
+  border-radius: 30px;
+  font-size: 0.8rem;
+  font-weight: bold;
+  margin-bottom: 15px;
+}
+
+.story-card h2 {
+  font-size: 1.8rem;
+  color: #34466b;
+  margin-bottom: 18px;
+}
+
+.story-text {
+  font-size: 1.1rem;
+  line-height: 1.9;
+  color: #5b6880;
+  margin-bottom: 30px;
+}
+
+.story-choice-heading {
+  color: #40537a;
+  margin-bottom: 18px;
+}
+
+/* CHOICES */
+
+.story-choices {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.story-choice-button {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  text-align: left;
+  padding: 18px 20px;
+  border: 2px solid #e0e9f4;
+  border-radius: 16px;
+  background: #f8fbff;
+  color: #344563;
+  font-size: 1.05rem;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.story-choice-button:hover {
+  background: #eaf4ff;
+  border-color: #8ab9f5;
+  transform: translateY(-2px);
+}
+
+.story-choice-points {
+  white-space: nowrap;
+  background: #fff0b9;
+  color: #896500;
+  padding: 8px 12px;
+  border-radius: 20px;
+  font-size: 0.85rem;
+  font-weight: bold;
+}
+
+/* ENDING */
+
+.story-ending {
+  background: #f0fbf4;
+  border: 1px solid #d2efdb;
+  border-radius: 20px;
+  padding: 25px;
+  margin-top: 20px;
+}
+
+.story-ending-trophy {
+  font-size: 4rem;
+}
+
+.story-ending h3 {
+  color: #288253;
+  font-size: 1.6rem;
+}
+
+.story-ending p {
+  line-height: 1.8;
+  color: #587465;
+}
+
+.story-total-stars {
+  background: #fff1b7;
+  color: #8a6500;
+  padding: 15px;
+  border-radius: 14px;
+  font-weight: bold;
+  margin: 20px 0;
+  font-size: 1.2rem;
+}
+
+.story-replay-button,
+.story-library-button {
+  width: 100%;
+  border: none;
+  padding: 14px;
+  border-radius: 12px;
+  margin-top: 12px;
+  cursor: pointer;
+  font-weight: bold;
+  font-size: 1rem;
+}
+
+.story-replay-button {
+  background: #62c991;
+  color: white;
+}
+
+.story-library-button {
+  background: #dbe9ff;
+  color: #34527e;
+}
+
+/* FOOTER */
+
+.story-footer {
+  text-align: center;
+  color: #708098;
+  margin-top: 25px;
+}
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+  .story-builder {
+    padding: 20px 12px;
+  }
+
+  .story-header {
+    justify-content: center;
+  }
+
+  .story-header-title h1 {
+    font-size: 1.4rem;
+  }
+
+  .story-card {
+    padding: 22px 16px;
+  }
+
+  .story-card h2 {
+    font-size: 1.5rem;
+  }
+
+  .story-illustration {
+    width: 110px;
+    height: 110px;
+    font-size: 4rem;
+  }
+
+  .story-text {
+    font-size: 1rem;
+  }
+
+  .story-choice-button {
+    padding: 15px;
+    font-size: 0.95rem;
+  }
+
+  .story-choice-points {
+    font-size: 0.75rem;
+  }
+}

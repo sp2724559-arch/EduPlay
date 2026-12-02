@@ -291,3 +291,55 @@
     height: 60px;
   }
 }
+
+
+/* Buddy header buttons */
+.buddy-header-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.buddy-clear-button {
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  font-size: 17px;
+  padding: 6px;
+  border-radius: 8px;
+  transition: background 0.2s ease;
+}
+
+.buddy-clear-button:hover {
+  background: rgba(255, 255, 255, 0.15);
+}
+
+/* Buddy typing indicator */
+.buddy-message.typing {
+  opacity: 0.75;
+  font-style: italic;
+  animation: buddyTyping 1s infinite alternate;
+}
+
+@keyframes buddyTyping {
+  from {
+    opacity: 0.45;
+  }
+
+  to {
+    opacity: 1;
+  }
+}
+
+/* Keep chat content readable */
+.buddy-message {
+  white-space: pre-line;
+  overflow-wrap: anywhere;
+}
+
+/* Smooth chat interactions */
+.buddy-suggestion-button,
+.buddy-input-area button,
+.buddy-close-button {
+  transition: all 0.2s ease;
+}
